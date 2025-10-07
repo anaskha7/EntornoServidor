@@ -1,0 +1,129 @@
+
+:root {
+  --bg: #000000;
+  --text: #ffffff;
+  --muted: #9ca3af;
+  --card-bg: #111111;
+  --border: #333333;
+
+  
+  --perfil:  #1e3a8a; 
+  --musica:  #2563eb; 
+  --pelis:   #3b82f6; 
+  --menu:    #60a5fa; 
+  --evento:  #93c5fd; 
+  --viaje:   #bfdbfe; 
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+
+.hero {
+  background: #111; 
+  height: 30vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0 0 1.5rem 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.hero .overlay {
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.hero span {
+  color: #60a5fa;
+}
+
+.hero p {
+  margin-top: 0.5rem;
+  color: var(--muted);
+}
+
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+
+.menu-card {
+  border: none;
+  cursor: pointer;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  color: #fff;
+  font: inherit;
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.menu-card h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.menu-card p {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+
+.menu-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.6);
+}
+
+
+.menu-card.perfil  { background: var(--perfil); }
+.menu-card.musica  { background: var(--musica); }
+.menu-card.pelis   { background: var(--pelis); }
+.menu-card.menu    { background: var(--menu); color: #000; }
+.menu-card.evento  { background: var(--evento); color: #000; }
+.menu-card.viaje   { background: var(--viaje); color: #000; }
+
+
+.content-box {
+  background: var(--card-bg);
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 4px 12px rgba(255,255,255,0.05);
+  margin-top: 2rem;
+  text-align: center;
+}
+
+
+.site-footer {
+  margin-top: 3rem;
+  padding: 2rem;
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+
+.menu-card.active {
+  outline: 3px solid #60a5fa;
+  transform: translateY(-6px) scale(1.05);
+}

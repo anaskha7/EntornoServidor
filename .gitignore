@@ -1,0 +1,13 @@
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Logs / temporales
+*.log
+*.tmp
+
+# Node / editor caches (por si acaso)
+node_modules/
+.vscode/
+.idea/
